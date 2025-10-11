@@ -1,2 +1,4 @@
 com/bsu/comp390/demo/DemoApplication.class
 com/bsu/comp390/controllers/DemoController.class
+com/bsu/comp390/daos/datasourceconfig/DataSourceConfig.class
+com/bsu/comp390/daos/DemoDao.class
