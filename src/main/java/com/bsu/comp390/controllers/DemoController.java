@@ -16,5 +16,8 @@ public class DemoController {
         return "Your first return";
     }
     
-    
+    @RequestMapping(value="/home.html", method = RequestMethod.GET)
+public String home(){
+    return "home.html";
+}
 }
